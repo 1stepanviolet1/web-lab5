@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    background: #f2f2f2;
+}
+
+.row {
+    display: flex;
+    max-width: 920px;
+    margin: 0 auto;
+}
+
+header {
+    background: white;
+}
+
+.top-bar {
+    height: 30px;
+    background: #f2f2f2;
+}
+
+header .row {
+    height: 100px;
+}
+
+.logo {
+    width: 280px;
+    background: #ffb6a5;
+}
+
+nav {
+    width: 640px;
+    background: #f0e68c;
+}
+
+.banner {
+    max-width: 920px;
+    height: 320px;
+    margin: 0 auto;
+    background: #8ef254;
+}
+
+main .row {
+    min-height: 420px;
+}
+
+.news {
+    width: 320px;
+    background: #f2af2d;
+}
+
+.offers {
+    width: 600px;
+    background: #8773f2;
+}
+
+footer {
+    background: #e6e6e6;
+}
+
+footer .row {
+    height: 300px;
+}
+
+.newsletter {
+    width: 320px;
+    background: #f25f68;
+}
+
+.about {
+    width: 200px;
+    background: #f2c332;
+}
+
+.social {
+    width: 200px;
+    background: #94f2e5;
+}
+
+address {
+    width: 200px;
+    background: #f28a22;
+}
+
+.bottom-bar {
+    height: 110px;
+    background: #454545;
+}
